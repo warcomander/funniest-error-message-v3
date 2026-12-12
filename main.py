@@ -3,6 +3,7 @@
 
 Writes the single-sentence error message to <output>/entry.txt.
 Deterministic, no network, no secrets, no dependencies.
+The joke: a human proves it is not a robot and gets called one anyway.
 """
 import os
 from pathlib import Path
